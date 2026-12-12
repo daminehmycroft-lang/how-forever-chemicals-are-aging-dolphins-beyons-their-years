@@ -1,0 +1,6 @@
+{
+  "name": "Dolphin Deep Dive",
+  "description": "Dive Deeper. Discover More. Save Our Dolphins! An interactive underwater educational expedition exploring how PFAS forever chemicals enter oceans, bioaccumulate in dolphins, and accelerate biological aging.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
